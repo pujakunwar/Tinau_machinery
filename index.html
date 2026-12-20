@@ -1,465 +1,1042 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tinau Machinery | Commercial & Industrial Equipment Supplier, Butwal</title>
-<meta name="description" content="Tinau Machinery, Butwal-09 Milanchowk. Engineering, workshop, construction, automobile, woodworking and agricultural equipment.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tinau Machinery | Commercial & Industrial Equipment Supplier</title>
+
+<meta name="description" content="Tinau Machinery - Engineering, workshop, construction, automobile, woodworking and agricultural machinery supplier in Milan Chowk, Butwal, Nepal.">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
 <style>
-:root{--navy:#0b2a5b;--navy2:#13438f;--sky:#e8f1fc;--sky2:#d3e5fa;--accent:#f5a623;--text:#1b2638;--muted:#5b6a82;--green:#25d366;--r:14px;--sh:0 6px 22px rgba(11,42,91,.12)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:78px}
-body{font-family:'Poppins','Noto Sans Devanagari',sans-serif;color:var(--text);background:#f7fafe;line-height:1.6}
-img,svg{max-width:100%}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1180px,92%);margin:auto}
-section{padding:72px 0}
-.title{text-align:center;margin-bottom:38px}
-.title h2{font-size:clamp(1.6rem,3vw,2.2rem);color:var(--navy);font-weight:700}
-.title p{color:var(--muted);max-width:620px;margin:8px auto 0}
-.title:after{content:"";display:block;width:70px;height:4px;border-radius:4px;background:var(--accent);margin:14px auto 0}
-.btn{display:inline-block;border:0;cursor:pointer;font:600 .95rem 'Poppins','Noto Sans Devanagari',sans-serif;padding:12px 26px;border-radius:50px;background:var(--navy);color:#fff;transition:.25s}
-.btn:hover{background:var(--navy2);transform:translateY(-2px)}
-.btn.alt{background:var(--accent);color:#1b1b1b}
-.btn.ghost{background:transparent;border:2px solid #fff}
-.btn.sm{padding:8px 16px;font-size:.82rem}
+:root {
+ --primary:#123d65;
+ --blue:#1769aa;
+ --sky:#e9f5ff;
+ --light:#f5f9fd;
+ --dark:#10283e;
+ --text:#52677b;
+ --white:#fff;
+ --orange:#f39a32;
+ --border:#e2ebf3;
+ --shadow:0 8px 30px rgba(18,61,101,.09);
+}
 
-.topbar{background:var(--navy);color:#dbe7fb;font-size:.82rem;padding:7px 0}
-.topbar .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
-.topbar a:hover{color:var(--accent)}
-header.main{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 2px 14px rgba(11,42,91,.1)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
-.brand{display:flex;align-items:center;gap:10px}
-.brand b{display:block;font-size:1.25rem;color:var(--navy);line-height:1.1;font-weight:800;letter-spacing:.5px}
-.brand small{font-size:.6rem;color:var(--muted);letter-spacing:.4px}
-nav ul{display:flex;gap:4px;list-style:none;align-items:center}
-nav a.l{padding:8px 12px;border-radius:8px;font-weight:500;font-size:.9rem;color:var(--navy)}
-nav a.l:hover,nav a.l.on{background:var(--sky)}
-.tools{display:flex;gap:8px;align-items:center}
-.lang{display:flex;border:2px solid var(--navy);border-radius:30px;overflow:hidden}
-.lang button{border:0;background:#fff;color:var(--navy);padding:5px 12px;font-weight:600;cursor:pointer;font-size:.8rem}
-.lang button.on{background:var(--navy);color:#fff}
-.cartbtn{position:relative;background:var(--sky);border:0;border-radius:50%;width:42px;height:42px;cursor:pointer;font-size:1.1rem}
-.cartbtn span{position:absolute;top:-4px;right:-4px;background:var(--accent);color:#000;font-size:.7rem;font-weight:700;min-width:20px;height:20px;border-radius:20px;display:grid;place-items:center}
-.burger{display:none;background:none;border:0;font-size:1.7rem;color:var(--navy);cursor:pointer}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
 
-.hero{background:linear-gradient(120deg,rgba(11,42,91,.94),rgba(19,67,143,.86)),repeating-linear-gradient(45deg,#0b2a5b 0 14px,#0d3170 14px 28px);color:#fff;padding:84px 0 96px;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
-.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.15;font-weight:800}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hero p{margin:16px 0 26px;color:#d6e4fb;max-width:540px}
-.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
-.greet{display:inline-block;background:rgba(245,166,35,.18);border:1px solid var(--accent);color:var(--accent);padding:4px 16px;border-radius:30px;font-size:.85rem;margin-bottom:14px}
-.badges{display:flex;gap:18px;margin-top:30px;flex-wrap:wrap}
-.badges div{font-size:.85rem;color:#cfe0fa}.badges b{display:block;font-size:1.5rem;color:#fff}
-.herologo{justify-self:center;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 12px 24px rgba(0,0,0,.35))}
-@keyframes float{50%{transform:translateY(-12px)}}
+body{
+ font-family:'Inter',sans-serif;
+ color:var(--dark);
+ background:#fff;
+ line-height:1.6;
+}
 
-.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
-.cat{background:#fff;border-radius:var(--r);padding:26px 20px;text-align:center;box-shadow:var(--sh);cursor:pointer;border:2px solid transparent;transition:.25s}
-.cat:hover{border-color:var(--navy2);transform:translateY(-6px)}
-.cat .ic{width:74px;height:74px;margin:0 auto 12px;border-radius:50%;background:var(--sky);display:grid;place-items:center;font-size:2rem}
-.cat h3{color:var(--navy);font-size:1.05rem}
-.cat p{font-size:.84rem;color:var(--muted)}
+a{text-decoration:none;color:inherit}
+button{font-family:inherit;cursor:pointer}
+.container{width:90%;max-width:1200px;margin:auto}
 
-.filter{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:14px}
-.filter button{border:2px solid var(--sky2);background:#fff;color:var(--navy);padding:8px 18px;border-radius:30px;font-weight:600;cursor:pointer;font-size:.85rem;font-family:inherit}
-.filter button.on,.filter button:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
-.search{display:block;margin:0 auto 28px;width:min(420px,100%);padding:11px 18px;border:2px solid var(--sky2);border-radius:30px;font:inherit;outline:0}
-.search:focus{border-color:var(--navy2)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
-.card{background:#fff;border-radius:var(--r);box-shadow:var(--sh);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
-.card:hover{transform:translateY(-5px)}
-.thumb{height:190px;display:grid;place-items:center;background:linear-gradient(135deg,var(--sky),var(--sky2));position:relative;overflow:hidden}
-.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff}
-.tag{position:absolute;top:10px;left:10px;background:var(--navy);color:#fff;font-size:.68rem;padding:3px 10px;border-radius:20px;z-index:2}
-.info{padding:16px;display:flex;flex-direction:column;flex:1}
-.info h4{font-size:.98rem;color:var(--navy);line-height:1.35}
-.info small{color:var(--muted);font-size:.78rem;flex:1;margin:4px 0 10px}
-.price{font-weight:700;font-size:1.1rem;color:#0d6b3a}
-.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.note{text-align:center;font-size:.8rem;color:var(--muted);margin-top:24px}
+.topbar{
+ background:var(--primary);
+ color:white;
+ padding:9px 0;
+ font-size:12px;
+}
+.topbar .container{
+ display:flex;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:10px;
+}
+.topbar i{color:#85d0ff;margin-right:6px}
 
-.bulk{background:linear-gradient(110deg,var(--navy),var(--navy2));color:#fff}
-.bulk .title h2{color:#fff}.bulk .title p{color:#cfe0fa}
-.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
-.tier{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:var(--r);padding:26px;text-align:center}
-.tier b{font-size:2.2rem;color:var(--accent);display:block}
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.s{background:#fff;border-radius:var(--r);padding:26px;box-shadow:var(--sh);border-top:4px solid var(--navy2)}
-.s .e{font-size:2rem}.s h3{color:var(--navy);margin:6px 0}.s p{font-size:.88rem;color:var(--muted)}
+header{
+ background:white;
+ position:sticky;
+ top:0;
+ z-index:1000;
+ box-shadow:0 3px 15px rgba(0,0,0,.05);
+}
+.nav{
+ min-height:83px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:20px;
+}
+.logo{
+ display:flex;
+ align-items:center;
+ gap:12px;
+}
+.logo-icon{
+ width:51px;height:51px;
+ background:linear-gradient(135deg,#1769aa,#123d65);
+ color:white;
+ border-radius:13px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:27px;
+ box-shadow:0 5px 15px #1769aa35;
+}
+.logo-name{
+ font-family:'Rajdhani',sans-serif;
+ font-weight:700;
+ font-size:27px;
+ line-height:1.05;
+ color:var(--primary);
+}
+.logo-name span{
+ display:block;
+ font-family:'Inter';
+ font-size:9px;
+ letter-spacing:1.5px;
+ color:#73899d;
+ font-weight:700;
+ margin-top:5px;
+}
+.navlinks{
+ display:flex;
+ align-items:center;
+ gap:23px;
+ font-size:13px;
+ font-weight:600;
+ color:#40566a;
+}
+.navlinks a:hover{color:var(--blue)}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.lang-btn,.cart-btn{
+ background:#eff7ff;
+ border:1px solid var(--border);
+ padding:10px 13px;
+ border-radius:8px;
+ color:var(--primary);
+ font-weight:700;
+}
+.cart-btn{position:relative}
+.cart-count{
+ background:var(--orange);
+ color:white;
+ border-radius:50%;
+ padding:2px 6px;
+ font-size:10px;
+ position:absolute;
+ top:-8px;right:-8px;
+}
+.menu-btn{display:none;background:none;border:0;font-size:23px;color:var(--primary)}
 
-.pay{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
-.methods{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.m{background:#fff;border-radius:12px;padding:16px;box-shadow:var(--sh);font-weight:600;color:var(--navy);display:flex;gap:10px;align-items:center;font-size:.9rem}
-.qrbox{background:#fff;border-radius:var(--r);padding:24px;text-align:center;box-shadow:var(--sh);max-width:320px;margin:auto}
-.qrbox .es{background:#60bb46;color:#fff;font-weight:800;border-radius:8px;padding:6px;margin-bottom:12px;letter-spacing:1px}
-.qrbox small{display:block;color:var(--muted);font-size:.74rem;margin-top:8px}
+.hero{
+ background:linear-gradient(115deg,#eaf6ff 0%,#f8fbff 55%,#d8edff 100%);
+ padding:85px 0 80px;
+ overflow:hidden;
+ position:relative;
+}
+.hero-grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ align-items:center;
+ gap:45px;
+}
+.eyebrow{
+ color:var(--blue);
+ font-size:12px;
+ letter-spacing:2px;
+ font-weight:800;
+ text-transform:uppercase;
+}
+.hero h1{
+ font-family:'Rajdhani',sans-serif;
+ font-size:65px;
+ line-height:1.04;
+ color:var(--primary);
+ margin:17px 0;
+ font-weight:700;
+}
+.hero h1 span{color:var(--blue)}
+.hero p{color:var(--text);font-size:15px;max-width:510px;margin-bottom:28px}
+.btn{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ gap:9px;
+ padding:13px 21px;
+ border-radius:7px;
+ background:var(--blue);
+ color:white;
+ font-size:13px;
+ font-weight:700;
+ border:1px solid var(--blue);
+ transition:.25s;
+}
+.btn:hover{background:var(--primary);transform:translateY(-2px)}
+.btn-outline{background:white;color:var(--primary);border-color:#c9dbea;margin-left:9px}
+.btn-outline:hover{color:white}
+.hero-image{
+ min-height:370px;
+ border-radius:22px;
+ background:linear-gradient(145deg,#143c60,#287db6);
+ position:relative;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ overflow:hidden;
+}
+.hero-image:before{
+ content:'';
+ width:330px;height:330px;
+ border:1px solid #ffffff35;
+ border-radius:50%;
+ position:absolute;
+}
+.hero-image:after{
+ content:'';
+ width:240px;height:240px;
+ border:1px solid #ffffff30;
+ border-radius:50%;
+ position:absolute;
+}
+.machine-art{
+ color:white;
+ font-size:160px;
+ z-index:1;
+ text-shadow:0 15px 35px #0005;
+}
+.hero-tag{
+ position:absolute;
+ bottom:24px;
+ right:20px;
+ background:white;
+ padding:13px 19px;
+ border-radius:10px;
+ color:var(--primary);
+ font-weight:800;
+ font-size:12px;
+ z-index:2;
+}
 
-.contact{display:grid;grid-template-columns:1fr 1.3fr;gap:28px}
-.cbox{background:#fff;border-radius:var(--r);padding:28px;box-shadow:var(--sh)}
-.cbox li{list-style:none;margin:14px 0;display:flex;gap:12px;font-size:.93rem}
-.cbox li span{font-size:1.2rem}
-.cbox input,.cbox textarea{width:100%;padding:10px 14px;border:2px solid var(--sky2);border-radius:10px;font:inherit;margin-top:10px;outline:0}
-.map{border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);min-height:380px}
-.map iframe{width:100%;height:100%;min-height:380px;border:0}
+.stats{
+ padding:27px 0;
+ border-bottom:1px solid var(--border);
+}
+.stats-grid{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:20px;
+}
+.stat{
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:12px;
+}
+.stat i{font-size:27px;color:var(--blue)}
+.stat strong{display:block;font-size:13px}
+.stat small{color:var(--text);font-size:11px}
 
-footer{background:#071c40;color:#b9cbe8;padding:46px 0 0}
-.fg{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}
-footer h4{color:#fff;margin-bottom:10px}
-footer a{display:block;margin:5px 0;font-size:.9rem}footer a:hover{color:var(--accent)}
-.copy{border-top:1px solid #1b3566;margin-top:30px;padding:16px 0;text-align:center;font-size:.8rem}
+section{padding:75px 0}
+.section-heading{text-align:center;margin-bottom:37px}
+.section-heading .eyebrow{margin-bottom:8px}
+.section-heading h2{
+ font-family:'Rajdhani',sans-serif;
+ font-size:39px;
+ color:var(--primary);
+ line-height:1.2;
+}
+.section-heading p{font-size:13px;color:var(--text);margin-top:8px}
 
-.drawer{position:fixed;top:0;right:-420px;width:min(400px,100%);height:100%;background:#fff;z-index:100;box-shadow:-8px 0 30px rgba(0,0,0,.2);transition:.35s;display:flex;flex-direction:column}
-.drawer.open{right:0}
-.drawer header{padding:16px 20px;background:var(--navy);color:#fff;display:flex;justify-content:space-between}
-.drawer header button{background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer}
-#items{flex:1;overflow:auto;padding:14px 20px}
-.it{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #e6edf7;font-size:.88rem}
-.qty button{width:24px;height:24px;border:0;border-radius:50%;background:var(--sky2);cursor:pointer;font-weight:700}
-.tot{padding:16px 20px;border-top:2px solid var(--sky);font-size:.92rem}
-.tot div{display:flex;justify-content:space-between;margin:3px 0}
-.tot .g{font-size:1.15rem;font-weight:700;color:var(--navy)}
-.ov{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:90;display:none}
-.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:var(--green);color:#fff;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3);font-size:1.7rem}
-.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,100px);background:var(--navy);color:#fff;padding:10px 22px;border-radius:30px;z-index:120;transition:.3s;font-size:.88rem}
-.toast.show{transform:translate(-50%,0)}
+.category-grid{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:18px;
+}
+.category{
+ padding:27px 17px;
+ text-align:center;
+ border:1px solid var(--border);
+ border-radius:13px;
+ transition:.25s;
+ background:white;
+}
+.category:hover{
+ transform:translateY(-6px);
+ box-shadow:var(--shadow);
+ border-color:#9dcdf1;
+}
+.category-icon{
+ width:67px;height:67px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ background:#eaf5ff;
+ border-radius:17px;
+ margin:0 auto 15px;
+ font-size:29px;
+ color:var(--blue);
+}
+.category h3{font-size:14px;margin-bottom:5px}
+.category p{font-size:11px;color:var(--text)}
 
-@media(max-width:900px){
- .hero .wrap,.pay,.contact,.fg{grid-template-columns:1fr}
- .herologo{display:none}
- .burger{display:block}
- nav{position:absolute;top:70px;left:0;right:0;background:#fff;max-height:0;overflow:hidden;transition:.3s;box-shadow:0 10px 20px rgba(0,0,0,.1)}
- nav.open{max-height:460px}
- nav ul{flex-direction:column;padding:12px;align-items:stretch}
- .topbar .wrap>span:last-child{display:none}
+.shop-section{background:var(--light)}
+.filter-bar{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:15px;
+ flex-wrap:wrap;
+ margin-bottom:25px;
+}
+.search-box{
+ display:flex;
+ border:1px solid var(--border);
+ background:white;
+ border-radius:8px;
+ overflow:hidden;
+ min-width:240px;
+}
+.search-box input{
+ border:0;outline:0;padding:12px;width:100%;
+ font-size:13px;
+}
+.search-box button{border:0;background:white;color:var(--blue);padding:0 15px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{
+ border:1px solid var(--border);
+ background:white;
+ padding:9px 13px;
+ border-radius:7px;
+ font-size:11px;
+ font-weight:700;
+ color:var(--text);
+}
+.filter.active,.filter:hover{background:var(--blue);color:white;border-color:var(--blue)}
+
+.product-grid{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:20px;
+}
+.product-card{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:12px;
+ overflow:hidden;
+ transition:.25s;
+}
+.product-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.product-img{
+ height:175px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ background:linear-gradient(135deg,#e9f5ff,#f6faff);
+ color:#3779a8;
+ font-size:67px;
+ position:relative;
+}
+.product-label{
+ position:absolute;
+ top:12px;left:12px;
+ background:var(--blue);
+ color:white;
+ font-size:9px;
+ padding:5px 9px;
+ border-radius:4px;
+ font-weight:700;
+}
+.product-info{padding:17px}
+.product-category{font-size:10px;color:var(--blue);font-weight:700;text-transform:uppercase}
+.product-info h3{font-size:14px;margin:6px 0}
+.product-description{font-size:11px;color:var(--text);min-height:36px}
+.price{font-size:19px;font-weight:800;color:var(--primary);margin:12px 0}
+.price small{font-size:10px;color:#8092a2;font-weight:500}
+.product-buttons{display:flex;gap:7px}
+.product-buttons button{
+ flex:1;
+ padding:10px 6px;
+ border-radius:6px;
+ border:0;
+ background:var(--blue);
+ color:white;
+ font-size:10px;
+ font-weight:700;
+}
+.product-buttons button:last-child{background:#e9f4ff;color:var(--primary)}
+.product-buttons button:hover{opacity:.8}
+.no-products{text-align:center;padding:40px;color:var(--text);grid-column:1/-1}
+
+.promo{
+ background:linear-gradient(115deg,#123d65,#1769aa);
+ color:white;
+ padding:48px 0;
+}
+.promo-inner{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:25px;
+}
+.promo h2{font-family:'Rajdhani';font-size:35px}
+.promo p{font-size:13px;color:#d6eaff}
+.promo .btn{background:white;color:var(--primary);border-color:white}
+
+.services-grid{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:17px;
+}
+.service{
+ padding:25px 20px;
+ border:1px solid var(--border);
+ border-radius:12px;
+}
+.service i{font-size:28px;color:var(--blue);margin-bottom:15px}
+.service h3{font-size:14px;margin-bottom:8px}
+.service p{font-size:11px;color:var(--text)}
+
+.payment-section{background:#f2f8fd}
+.payment-grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:30px;
+ align-items:center;
+}
+.payment-info h2{
+ font-family:'Rajdhani';
+ font-size:38px;
+ color:var(--primary);
+}
+.payment-info p{font-size:13px;color:var(--text);margin:13px 0}
+.payment-methods{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.payment-methods span{
+ background:white;border:1px solid var(--border);
+ padding:12px 16px;border-radius:8px;
+ font-size:12px;font-weight:800;color:var(--primary);
+}
+.qr-card{
+ background:white;
+ border:1px solid var(--border);
+ border-radius:16px;
+ padding:27px;
+ text-align:center;
+ max-width:340px;
+ margin:auto;
+ box-shadow:var(--shadow);
+}
+.qr-card img{width:180px;height:180px;object-fit:contain;margin:15px auto}
+.qr-card h3{color:var(--primary);font-size:17px}
+.qr-card p{font-size:11px;color:var(--text)}
+.demo-note{font-size:10px!important;color:#d47a20!important;margin-top:10px}
+
+.location-grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:30px;
+ align-items:center;
+}
+.contact-info h2{
+ font-family:'Rajdhani';font-size:37px;color:var(--primary);
+}
+.contact-info p{font-size:13px;color:var(--text);margin:14px 0}
+.contact-row{
+ display:flex;align-items:center;gap:13px;margin:17px 0;
+ font-size:13px;
+}
+.contact-row i{
+ background:#eaf5ff;color:var(--blue);
+ width:39px;height:39px;
+ display:flex;align-items:center;justify-content:center;
+ border-radius:9px;
+}
+.map-frame{width:100%;height:350px;border:0;border-radius:13px}
+.contact-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+
+footer{
+ background:#102b43;
+ color:white;
+ padding:55px 0 20px;
+}
+.footer-grid{
+ display:grid;
+ grid-template-columns:1.5fr 1fr 1fr 1.2fr;
+ gap:30px;
+}
+footer h3{font-size:15px;margin-bottom:17px}
+footer p,footer a{font-size:11px;color:#c0d1df}
+footer a{display:block;margin:9px 0}
+footer a:hover{color:#78c8ff}
+.footer-logo{font-family:'Rajdhani';font-size:27px;font-weight:700}
+.footer-bottom{
+ border-top:1px solid #ffffff25;
+ margin-top:35px;padding-top:20px;
+ display:flex;justify-content:space-between;
+ font-size:10px;color:#9eb4c7;gap:10px;flex-wrap:wrap;
+}
+.social{display:flex;gap:15px;margin-top:15px}
+.social a{font-size:19px}
+
+.cart-panel{
+ position:fixed;
+ top:0;right:-420px;
+ width:380px;max-width:90%;
+ height:100vh;
+ background:white;
+ z-index:2000;
+ box-shadow:-10px 0 30px #0002;
+ padding:25px;
+ transition:.3s;
+ overflow:auto;
+}
+.cart-panel.open{right:0}
+.cart-head{display:flex;justify-content:space-between;align-items:center}
+.cart-head button{border:0;background:none;font-size:22px}
+.cart-item{
+ display:flex;justify-content:space-between;
+ border-bottom:1px solid var(--border);
+ padding:15px 0;gap:10px;font-size:12px;
+}
+.cart-item button{border:0;background:none;color:#d44}
+.cart-total{font-size:19px;font-weight:800;margin:25px 0}
+.checkout-btn{width:100%;border:0;margin-bottom:10px}
+.overlay{
+ display:none;position:fixed;inset:0;background:#0006;z-index:1500
+}
+.overlay.show{display:block}
+.whatsapp-float{
+ position:fixed;bottom:25px;right:25px;
+ width:55px;height:55px;border-radius:50%;
+ background:#20bf65;color:white;
+ display:flex;align-items:center;justify-content:center;
+ font-size:27px;z-index:1200;
+ box-shadow:0 5px 20px #0003;
+}
+#toast{
+ position:fixed;bottom:95px;left:50%;
+ transform:translateX(-50%);
+ background:#123d65;color:white;
+ padding:12px 22px;border-radius:8px;
+ font-size:12px;display:none;z-index:3000;
+}
+@media(max-width:950px){
+ .navlinks{gap:12px;font-size:11px}
+ .product-grid{grid-template-columns:repeat(3,1fr)}
+ .category-grid,.services-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:700px){
+ .topbar .container{justify-content:center}
+ .nav{min-height:72px}
+ .menu-btn{display:block}
+ .navlinks{
+ display:none;
+ position:absolute;top:72px;left:0;width:100%;
+ background:white;padding:20px;
+ flex-direction:column;align-items:flex-start;
+ box-shadow:var(--shadow);
+ }
+ .navlinks.show{display:flex}
+ .hero{padding:55px 0}
+ .hero-grid,.payment-grid,.location-grid{grid-template-columns:1fr}
+ .hero h1{font-size:49px}
+ .hero-image{min-height:280px}
+ .machine-art{font-size:115px}
+ .stats-grid{grid-template-columns:repeat(2,1fr)}
+ .stat{justify-content:flex-start}
+ .product-grid{grid-template-columns:repeat(2,1fr);gap:11px}
+ .product-img{height:140px;font-size:48px}
+ .product-info{padding:12px}
+ .product-info h3{font-size:12px}
+ .price{font-size:16px}
+ .product-buttons{flex-direction:column}
+ .filter-bar{align-items:stretch}
+ .filters{overflow-x:auto;padding-bottom:8px}
+ .filter{white-space:nowrap}
+ .promo-inner{flex-direction:column;align-items:flex-start}
+ .footer-grid{grid-template-columns:repeat(2,1fr)}
+ section{padding:55px 0}
+ .section-heading h2{font-size:32px}
+}
+@media(max-width:390px){
+ .product-grid{grid-template-columns:1fr}
+ .category-grid,.services-grid{grid-template-columns:1fr 1fr}
+ .logo-name{font-size:23px}
 }
 </style>
 </head>
+
 <body>
 
-<!-- Logo: Radha Krishna emblem (peacock feather, flute, lotus) -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <symbol id="logo" viewBox="0 0 100 100">
-  <circle cx="50" cy="50" r="48" fill="#0b2a5b" stroke="#f5a623" stroke-width="3"/>
-  <circle cx="50" cy="50" r="42" fill="none" stroke="#f5a623" stroke-opacity=".45" stroke-width="1" stroke-dasharray="2 3"/>
-  <g fill="#f7b6cc" stroke="#fff" stroke-width=".8">
-   <ellipse cx="50" cy="76" rx="6" ry="13" transform="rotate(-55 50 88)"/>
-   <ellipse cx="50" cy="76" rx="6" ry="13" transform="rotate(55 50 88)"/>
-   <ellipse cx="50" cy="76" rx="6" ry="13" transform="rotate(-28 50 88)"/>
-   <ellipse cx="50" cy="76" rx="6" ry="13" transform="rotate(28 50 88)"/>
-   <ellipse cx="50" cy="75" rx="6" ry="14"/>
-  </g>
-  <path d="M50 58 Q49 66 50 72" stroke="#f5a623" stroke-width="2" fill="none"/>
-  <ellipse cx="50" cy="38" rx="13" ry="19" fill="#1f9d8f"/>
-  <ellipse cx="50" cy="37" rx="9" ry="14" fill="#13438f"/>
-  <ellipse cx="50" cy="36" rx="5" ry="9" fill="#2bb5a4"/>
-  <ellipse cx="50" cy="35" rx="2.6" ry="5.5" fill="#f5a623"/>
-  <g transform="rotate(-22 50 52)">
-   <rect x="14" y="50" width="72" height="4.5" rx="2.2" fill="#f5a623" stroke="#fff" stroke-width=".6"/>
-   <circle cx="62" cy="52.2" r="1" fill="#0b2a5b"/><circle cx="68" cy="52.2" r="1" fill="#0b2a5b"/><circle cx="74" cy="52.2" r="1" fill="#0b2a5b"/>
-  </g>
- </symbol>
-</svg>
-
-<div class="topbar"><div class="wrap">
- <span>📞 <a href="tel:071536509">071-536509</a> &nbsp;|&nbsp; 💬 <a href="https://wa.me/9779857044106">9857044106</a></span>
- <span>✉️ <a href="mailto:bhuwantandan9@gmail.com">bhuwantandan9@gmail.com</a></span>
- <span data-i18n="hours">Open: Sun–Fri, 8:00 AM – 7:00 PM</span>
-</div></div>
-
-<header class="main"><div class="wrap nav">
- <a href="#home" class="brand">
-  <svg width="50" height="50" aria-label="Tinau Machinery logo"><use href="#logo"/></svg>
-  <div><b>TINAU MACHINERY</b><small data-i18n="sub">COMMERCIAL & INDUSTRIAL EQUIPMENT SUPPLIER</small></div>
- </a>
- <nav id="nav"><ul>
-  <li><a class="l" href="#home" data-i18n="n_home">Home</a></li>
-  <li><a class="l" href="#categories" data-i18n="n_cat">Categories</a></li>
-  <li><a class="l" href="#shop" data-i18n="n_shop">Shop</a></li>
-  <li><a class="l" href="#offers" data-i18n="n_off">Bulk Offers</a></li>
-  <li><a class="l" href="#services" data-i18n="n_svc">Services</a></li>
-  <li><a class="l" href="#payment" data-i18n="n_pay">Payment</a></li>
-  <li><a class="l" href="#contact" data-i18n="n_con">Map & Contact</a></li>
- </ul></nav>
- <div class="tools">
-  <div class="lang"><button class="on" data-l="en">EN</button><button data-l="ne">नेपा</button></div>
-  <button class="cartbtn" id="openCart" aria-label="Cart">🛒<span id="cc">0</span></button>
-  <button class="burger" id="burger" aria-label="Menu">☰</button>
+<div class="topbar">
+ <div class="container">
+  <span><i class="fa-solid fa-location-dot"></i> Butwal-09, Milan Chowk, Rupandehi, Nepal</span>
+  <span><i class="fa-solid fa-phone"></i> 071-536509 &nbsp; | &nbsp; <i class="fa-solid fa-clock"></i> Visit Our Store</span>
  </div>
-</div></header>
+</div>
 
-<section class="hero" id="home"><div class="wrap">
- <div>
-  <span class="greet" data-i18n="greet">🙏 Jai Shree Radha Krishna</span>
-  <h1><span data-i18n="h1a">Reliable Machines for</span> <em data-i18n="h1b">Every Workshop & Farm</em></h1>
-  <p data-i18n="hp">Commercial and industrial equipment supplier in Butwal. Engineering and workshop equipment, construction and automobile gear, woodworking and agricultural tools, all at honest market prices.</p>
-  <div class="cta"><a href="#shop" class="btn alt" data-i18n="shopnow">Shop Now</a><a href="https://wa.me/9779857044106" class="btn ghost" target="_blank" rel="noopener" data-i18n="askwa">Ask on WhatsApp</a></div>
-  <div class="badges">
-   <div><b id="pc">40</b><span data-i18n="b1">Products</span></div>
-   <div><b>5</b><span data-i18n="b2">Categories</span></div>
-   <div><b>✔</b><span data-i18n="b3">After-sales Support</span></div>
+<header>
+ <div class="container nav">
+  <a href="#home" class="logo">
+   <div class="logo-icon"><i class="fa-solid fa-gears"></i></div>
+   <div class="logo-name">TINAU MACHINERY
+    <span>COMMERCIAL & INDUSTRIAL EQUIPMENT</span>
+   </div>
+  </a>
+
+  <nav class="navlinks" id="navlinks">
+   <a href="#home" data-en="Home" data-np="गृहपृष्ठ">Home</a>
+   <a href="#categories" data-en="Categories" data-np="वर्गहरू">Categories</a>
+   <a href="#shop" data-en="Shop" data-np="किनमेल">Shop</a>
+   <a href="#products" data-en="Products" data-np="उत्पादनहरू">Products</a>
+   <a href="#services" data-en="Services" data-np="सेवाहरू">Services</a>
+   <a href="#location" data-en="Location" data-np="स्थान">Location</a>
+   <a href="#contact" data-en="Contact" data-np="सम्पर्क">Contact</a>
+  </nav>
+
+  <div class="nav-actions">
+   <button class="lang-btn" id="languageBtn">नेपाली</button>
+   <button class="cart-btn" onclick="toggleCart()">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span class="cart-count" id="cartCount">0</span>
+   </button>
+   <button class="menu-btn" onclick="$('#navlinks').slideToggle()">
+    <i class="fa-solid fa-bars"></i>
+   </button>
   </div>
  </div>
- <svg class="herologo" width="280" height="280"><use href="#logo"/></svg>
-</div></section>
+</header>
 
-<section id="categories"><div class="wrap">
- <div class="title"><h2 data-i18n="n_cat">Categories</h2><p data-i18n="catp">Choose a category to see products.</p></div>
- <div class="cats" id="catGrid"></div>
-</div></section>
-
-<section id="shop" style="background:#fff"><div class="wrap">
- <div class="title"><h2 data-i18n="n_shop">Shop & Products</h2><p data-i18n="shopp">Prices in Nepalese Rupees (NPR), indicative Butwal retail rates.</p></div>
- <div class="filter" id="filters"></div>
- <input class="search" id="q" type="search" placeholder="Search product…" data-ph="search">
- <div class="grid" id="products"></div>
- <p class="note" data-i18n="pnote">* Prices include 13% VAT where applicable and may change with brand and stock. Call 071-536509 for the latest rate.</p>
-</div></section>
-
-<section class="bulk" id="offers"><div class="wrap">
- <div class="title"><h2 data-i18n="n_off">Bulk Buying Discounts</h2><p data-i18n="offp">Buying for a contractor site, workshop or cooperative? Order more, pay less. The discount is applied automatically in your cart.</p></div>
- <div class="tiers">
-<section id="services"><div class="wrap">
- <div class="title"><h2 data-i18n="n_svc">Services & Support</h2><p data-i18n="svcp">We stand behind every machine we sell.</p></div>
- <div class="svc">
-  <div class="s"><div class="e">🔩</div><h3 data-i18n="s1h">Spare Parts</h3><p data-i18n="s1p">Belts, bearings, carbon brushes, blades, pump seals, spark plugs and more for most popular brands.</p></div>
-  <div class="s"><div class="e">🛠️</div><h3 data-i18n="s2h">After-Sales Service</h3><p data-i18n="s2p">Installation guidance, repair, servicing and warranty support from trained technicians.</p></div>
-  <div class="s"><div class="e">🚚</div><h3 data-i18n="s3h">Delivery</h3><p data-i18n="s3p">Same-day pickup at the shop, local delivery in Butwal, and cargo or bus parcel to all districts of Nepal.</p></div>
-  <div class="s"><div class="e">📋</div><h3 data-i18n="s4h">Quotation & Bill</h3><p data-i18n="s4p">PAN/VAT bill and written quotations for offices, contractors, schools and farms.</p></div>
-  <div class="s"><div class="e">🛡️</div><h3 data-i18n="s5h">Warranty</h3><p data-i18n="s5p">Brand warranty on electrical and engine machines. Ask us for the warranty card.</p></div>
-  <div class="s"><div class="e">🤝</div><h3 data-i18n="s6h">Expert Advice</h3><p data-i18n="s6p">Not sure which machine you need? Tell us your work and capacity; we suggest the right one.</p></div>
- </div>
-</div></section>
-
-<section id="payment" style="background:#fff"><div class="wrap">
- <div class="title"><h2 data-i18n="n_pay">Payment Methods</h2><p data-i18n="payp">Pay the way that is easiest for you.</p></div>
- <div class="pay">
-  <div class="methods">
-   <div class="m">💵 <span data-i18n="m1">Cash at Shop</span></div>
-   <div class="m">📱 eSewa</div>
-   <div class="m">📲 Khalti</div>
-   <div class="m">🏦 <span data-i18n="m4">Bank Transfer</span></div>
-   <div class="m">💳 <span data-i18n="m5">Mobile Banking / Fonepay</span></div>
-   <div class="m">🧾 <span data-i18n="m6">Cheque (regular customers)</span></div>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow"><i class="fa-solid fa-industry"></i> Your Trusted Machinery Partner</div>
+   <h1>POWERING<br>YOUR <span>WORK.</span><br>BUILDING<br>YOUR FUTURE.</h1>
+   <p>
+    Quality machinery, industrial equipment and professional tools
+    for businesses, workshops, construction and agriculture.
+    Your reliable equipment partner in Butwal, Nepal.
+   </p>
+   <a href="#shop" class="btn"><i class="fa-solid fa-store"></i> Explore Products</a>
+   <a href="#contact" class="btn btn-outline">Contact Us</a>
   </div>
-  <div class="qrbox">
-   <div class="es">eSewa</div>
-   <div id="qr"></div>
-   <b style="color:var(--navy)">Tinau Machinery</b>
-   <small>eSewa ID: 9857044106</small>
-   <small data-i18n="qrnote">Demo QR for design only. Replace it with your real eSewa QR image.</small>
+
+  <div class="hero-image">
+   <div class="machine-art"><i class="fa-solid fa-industry"></i></div>
+   <div class="hero-tag"><i class="fa-solid fa-check-circle"></i> Quality • Reliability • Service</div>
   </div>
  </div>
-</div></section>
+</section>
 
-<section id="contact"><div class="wrap">
- <div class="title"><h2 data-i18n="n_con">Map & Contact</h2><p data-i18n="conp">Visit our shop or send us your requirement.</p></div>
- <div class="contact">
-  <div class="cbox">
-   <ul>
-    <li><span>📍</span><div><b data-i18n="addr">Address</b><br>Butwal-09, Milanchowk, Rupandehi, Nepal</div></li>
-    <li><span>📞</span><div><b data-i18n="phone">Phone</b><br><a href="tel:071536509">071-536509</a></div></li>
-    <li><span>💬</span><div><b>WhatsApp</b><br><a href="https://wa.me/9779857044106" target="_blank" rel="noopener">9857044106</a></div></li>
-    <li><span>✉️</span><div><b>Email</b><br><a href="mailto:bhuwantandan9@gmail.com">bhuwantandan9@gmail.com</a></div></li>
-    <li><span>📘</span><div><b>Facebook</b><br><a href="https://www.facebook.com/p/Tinau-Machinery-100044257249787/" target="_blank" rel="noopener">Tinau Machinery</a></div></li>
-   </ul>
-   <form id="enq">
-    <input id="en" placeholder="Your name" data-ph="yname" required>
-    <input id="ep" placeholder="Phone" data-ph="yphone" required>
-    <textarea id="em" rows="3" placeholder="What do you need?" data-ph="yneed" required></textarea>
-    <button class="btn" style="margin-top:12px;width:100%" data-i18n="send">Send via WhatsApp</button>
-   </form>
+<div class="stats">
+ <div class="container stats-grid">
+  <div class="stat"><i class="fa-solid fa-gears"></i><div><strong>Machinery Solutions</strong><small>Industrial & commercial</small></div></div>
+  <div class="stat"><i class="fa-solid fa-screwdriver-wrench"></i><div><strong>Spare Parts</strong><small>Parts & accessories</small></div></div>
+  <div class="stat"><i class="fa-solid fa-truck-fast"></i><div><strong>Delivery Support</strong><small>Available on request</small></div></div>
+  <div class="stat"><i class="fa-solid fa-headset"></i><div><strong>Customer Support</strong><small>After-sales assistance</small></div></div>
+ </div>
+</div>
+
+<section id="categories">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Explore Our Range</div>
+   <h2>Shop By Categories</h2>
+   <p>Everything you need for your workshop, business and industry.</p>
   </div>
-  <div class="map"><iframe title="Tinau Machinery location" loading="lazy" src="https://www.google.com/maps?q=Milanchowk,Butwal,Nepal&output=embed"></iframe></div>
- </div>
-</div></section>
 
-<footer><div class="wrap">
- <div class="fg">
-  <div><h4>TINAU MACHINERY</h4><p data-i18n="fabout">Commercial and industrial equipment supplier serving Butwal, Rupandehi and western Nepal.</p></div>
-  <div><h4 data-i18n="ql">Quick Links</h4><a href="#categories" data-i18n="n_cat">Categories</a><a href="#shop" data-i18n="n_shop">Shop</a><a href="#offers" data-i18n="n_off">Bulk Offers</a><a href="#contact" data-i18n="n_con">Map & Contact</a></div>
-  <div><h4 data-i18n="fol">Follow Us</h4><a href="https://www.facebook.com/p/Tinau-Machinery-100044257249787/" target="_blank" rel="noopener">Facebook</a><a href="https://wa.me/9779857044106" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:bhuwantandan9@gmail.com">Email</a></div>
+  <div class="category-grid">
+   <a class="category" href="#shop" onclick="setFilter('engineering')">
+    <div class="category-icon"><i class="fa-solid fa-gears"></i></div>
+    <h3>Engineering & Workshop</h3>
+    <p>Workshop machines, welding and engineering tools.</p>
+   </a>
+   <a class="category" href="#shop" onclick="setFilter('construction')">
+    <div class="category-icon"><i class="fa-solid fa-helmet-safety"></i></div>
+    <h3>Construction Equipment</h3>
+    <p>Power tools and construction machinery.</p>
+   </a>
+   <a class="category" href="#shop" onclick="setFilter('automobile')">
+    <div class="category-icon"><i class="fa-solid fa-car"></i></div>
+    <h3>Automobile Gear</h3>
+    <p>Automotive tools and garage equipment.</p>
+   </a>
+   <a class="category" href="#shop" onclick="setFilter('agriculture')">
+    <div class="category-icon"><i class="fa-solid fa-tractor"></i></div>
+    <h3>Agriculture & Woodworking</h3>
+    <p>Farm tools, cutting and woodworking machines.</p>
+   </a>
+  </div>
  </div>
- <div class="copy">© <span id="yr"></span> Tinau Machinery, Butwal. All rights reserved. &nbsp;|&nbsp; 🙏 Jai Shree Radha Krishna</div>
-</div></footer>
+</section>
 
-<a class="wa" href="https://wa.me/9779857044106" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
-<div class="ov" id="ov"></div>
-<aside class="drawer" id="drawer">
- <header><b data-i18n="yc">Your Cart</b><button id="closeCart">×</button></header>
- <div id="items"></div>
- <div class="tot">
-  <div><span data-i18n="sub1">Subtotal</span><span id="st">Rs 0</span></div>
-  <div><span data-i18n="disc">Bulk discount</span><span id="ds">- Rs 0</span></div>
-  <div class="g"><span>Total</span><span id="gt">Rs 0</span></div>
-  <button class="btn alt" id="order" style="width:100%;margin-top:10px" data-i18n="order">Order on WhatsApp</button>
+<section class="shop-section" id="shop">
+ <div class="container">
+  <div class="section-heading" id="products">
+   <div class="eyebrow">Our Product Collection</div>
+   <h2>Featured Products</h2>
+   <p>Explore our equipment range with suggested Nepal retail prices.</p>
+  </div>
+
+  <div class="filter-bar">
+   <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search machinery and tools...">
+    <button><i class="fa-solid fa-search"></i></button>
+   </div>
+   <div class="filters">
+    <button class="filter active" onclick="setFilter('all')">All Products</button>
+    <button class="filter" onclick="setFilter('engineering')">Engineering</button>
+    <button class="filter" onclick="setFilter('construction')">Construction</button>
+    <button class="filter" onclick="setFilter('automobile')">Automobile</button>
+    <button class="filter" onclick="setFilter('agriculture')">Agriculture</button>
+   </div>
+  </div>
+
+  <div class="product-grid" id="productGrid"></div>
  </div>
-</aside>
-<div class="toast" id="toast"></div>
+</section>
+
+<div class="promo">
+ <div class="container promo-inner">
+  <div>
+   <h2>Looking for Industrial Machinery?</h2>
+   <p>Contact us for bulk orders, product availability and special quotations.</p>
+  </div>
+  <a class="btn" href="https://wa.me/9779857044106" target="_blank">
+   <i class="fa-brands fa-whatsapp"></i> Get a Quotation
+  </a>
+ </div>
+</div>
+
+<section id="services">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Beyond Selling Equipment</div>
+   <h2>Our Services & Support</h2>
+   <p>We aim to support your business even after the purchase.</p>
+  </div>
+
+  <div class="services-grid">
+   <div class="service">
+    <i class="fa-solid fa-screwdriver-wrench"></i>
+    <h3>Spare Parts</h3>
+    <p>Ask us about compatible machinery spare parts, accessories and replacement components.</p>
+   </div>
+   <div class="service">
+    <i class="fa-solid fa-headset"></i>
+    <h3>After-Sales Service</h3>
+    <p>Product guidance, maintenance assistance and service coordination.</p>
+   </div>
+   <div class="service">
+    <i class="fa-solid fa-truck-fast"></i>
+    <h3>Delivery Options</h3>
+    <p>Store pickup and delivery arrangements within Butwal and other locations, subject to availability.</p>
+   </div>
+   <div class="service">
+    <i class="fa-solid fa-file-invoice"></i>
+    <h3>Business Quotations</h3>
+    <p>Contact us for bulk purchasing, business orders and customized quotations.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="payment-section" id="payment">
+ <div class="container payment-grid">
+  <div class="payment-info">
+   <div class="eyebrow">Easy & Convenient Payments</div>
+   <h2>Payment Methods</h2>
+   <p>We aim to make your shopping experience convenient. Confirm payment details with our store before transferring money.</p>
+   <div class="payment-methods">
+    <span><i class="fa-solid fa-money-bill-wave"></i> Cash</span>
+    <span><i class="fa-solid fa-mobile-screen"></i> eSewa</span>
+    <span><i class="fa-solid fa-building-columns"></i> Bank Transfer</span>
+    <span><i class="fa-solid fa-qrcode"></i> QR Payment</span>
+   </div>
+   <p><strong>Note:</strong> Please contact our store to receive the verified payment QR and account details.</p>
+  </div>
+
+  <div class="qr-card">
+   <h3><i class="fa-solid fa-qrcode"></i> eSewa QR Payment</h3>
+   <p>Demo QR design for website preview</p>
+   <img id="demoQR" alt="Demo QR Code">
+   <p><strong>TINAU MACHINERY</strong></p>
+   <p class="demo-note">DEMO ONLY – NOT A REAL PAYMENT QR</p>
+  </div>
+ </div>
+</section>
+
+<section id="location">
+ <div class="container location-grid">
+  <div class="contact-info" id="contact">
+   <div class="eyebrow">Visit Our Store</div>
+   <h2>Find Tinau Machinery</h2>
+   <p>We welcome you to visit our store for machinery, equipment, tools and spare parts.</p>
+
+   <div class="contact-row">
+    <i class="fa-solid fa-location-dot"></i>
+    <div><strong>Our Address</strong><br>Butwal-09, Milan Chowk, Rupandehi, Nepal</div>
+   </div>
+   <div class="contact-row">
+    <i class="fa-solid fa-phone"></i>
+    <div><strong>Telephone</strong><br><a href="tel:071536509">071-536509</a></div>
+   </div>
+   <div class="contact-row">
+    <i class="fa-brands fa-whatsapp"></i>
+    <div><strong>WhatsApp / Mobile</strong><br><a href="https://wa.me/9779857044106">9857044106</a></div>
+   </div>
+   <div class="contact-row">
+    <i class="fa-solid fa-envelope"></i>
+    <div><strong>Email</strong><br><a href="mailto:bhuwantandan9@gmail.com">bhuwantandan9@gmail.com</a></div>
+   </div>
+
+   <div class="contact-buttons">
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Tinau+Machinery+Milan+Chowk+Butwal+Nepal" target="_blank">
+     <i class="fa-solid fa-map-location-dot"></i> Get Directions
+    </a>
+    <a class="btn btn-outline" href="https://www.facebook.com/p/Tinau-Machinery-100044257249787/" target="_blank">
+     <i class="fa-brands fa-facebook"></i> Facebook
+    </a>
+   </div>
+  </div>
+
+  <iframe class="map-frame"
+   src="https://maps.google.com/maps?q=Milan%20Chowk%2C%20Butwal%2C%20Nepal&t=&z=15&ie=UTF8&iwloc=&output=embed"
+   loading="lazy" allowfullscreen>
+  </iframe>
+ </div>
+</section>
+
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <div class="footer-logo"><i class="fa-solid fa-gears"></i> TINAU MACHINERY</div>
+    <p style="margin-top:12px">Commercial and industrial equipment supplier. Providing machinery, workshop tools, construction gear and agricultural equipment in Butwal, Nepal.</p>
+    <div class="social">
+     <a href="https://www.facebook.com/p/Tinau-Machinery-100044257249787/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+     <a href="https://wa.me/9779857044106" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+     <a href="mailto:bhuwantandan9@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+   </div>
+   <div>
+    <h3>Quick Links</h3>
+    <a href="#home">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#shop">Shop Products</a>
+    <a href="#services">Our Services</a>
+    <a href="#payment">Payment Methods</a>
+   </div>
+   <div>
+    <h3>Our Categories</h3>
+    <a href="#shop">Engineering Tools</a>
+    <a href="#shop">Construction Equipment</a>
+    <a href="#shop">Automobile Gear</a>
+    <a href="#shop">Agricultural Tools</a>
+    <a href="#shop">Woodworking Machines</a>
+   </div>
+   <div>
+    <h3>Contact Information</h3>
+    <p><i class="fa-solid fa-location-dot"></i> Butwal-09, Milan Chowk</p>
+    <p><i class="fa-solid fa-phone"></i> 071-536509</p>
+    <p><i class="fa-brands fa-whatsapp"></i> 9857044106</p>
+    <p><i class="fa-solid fa-envelope"></i> bhuwantandan9@gmail.com</p>
+   </div>
+  </div>
+
+  <div class="footer-bottom">
+   <span>© <span id="year"></span> Tinau Machinery. All Rights Reserved.</span>
+   <span>Quality Equipment. Reliable Solutions.</span>
+  </div>
+ </div>
+</footer>
+
+<div class="overlay" id="overlay" onclick="toggleCart()"></div>
+
+<div class="cart-panel" id="cartPanel">
+ <div class="cart-head">
+  <h2><i class="fa-solid fa-cart-shopping"></i> Your Cart</h2>
+  <button onclick="toggleCart()"><i class="fa-solid fa-xmark"></i></button>
+ </div>
+ <div id="cartItems"></div>
+ <div class="cart-total">Total: <span id="cartTotal">Rs. 0</span></div>
+ <button class="btn checkout-btn" onclick="checkoutWhatsApp()">
+  <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+ </button>
+ <button class="btn checkout-btn" style="background:#eaf5ff;color:#123d65;border-color:#eaf5ff" onclick="toggleCart()">Continue Shopping</button>
+</div>
+
+<a class="whatsapp-float" href="https://wa.me/9779857044106?text=Hello%20Tinau%20Machinery%2C%20I%20want%20to%20know%20about%20your%20products." target="_blank">
+ <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<div id="toast"></div>
 
 <script>
-$(function(){
-var T={
-en:{hours:"Open: Sun–Fri, 8:00 AM – 7:00 PM",sub:"COMMERCIAL & INDUSTRIAL EQUIPMENT SUPPLIER",n_home:"Home",n_cat:"Categories",n_shop:"Shop",n_off:"Bulk Offers",n_svc:"Services",n_pay:"Payment",n_con:"Map & Contact",greet:"🙏 Jai Shree Radha Krishna",
-h1a:"Reliable Machines for",h1b:"Every Workshop & Farm",hp:"Commercial and industrial equipment supplier in Butwal. Engineering and workshop equipment, construction and automobile gear, woodworking and agricultural tools, all at honest market prices.",shopnow:"Shop Now",askwa:"Ask on WhatsApp",b1:"Products",b2:"Categories",b3:"After-sales Support",
-catp:"Choose a category to see products.",shopp:"Prices in Nepalese Rupees (NPR), indicative Butwal retail rates.",pnote:"* Prices include 13% VAT where applicable and may change with brand and stock. Call 071-536509 for the latest rate.",
-offp:"Buying for a contractor site, workshop or cooperative? Order more, pay less. The discount is applied automatically in your cart.",t1:"on 5–9 items",t2:"on 10–19 items",t3:"on 20+ items or special tenders",
-svcp:"We stand behind every machine we sell.",s1h:"Spare Parts",s1p:"Belts, bearings, carbon brushes, blades, pump seals, spark plugs and more for most popular brands.",s2h:"After-Sales Service",s2p:"Installation guidance, repair, servicing and warranty support from trained technicians.",s3h:"Delivery",s3p:"Same-day pickup at the shop, local delivery in Butwal, and cargo or bus parcel to all districts of Nepal.",s4h:"Quotation & Bill",s4p:"PAN/VAT bill and written quotations for offices, contractors, schools and farms.",s5h:"Warranty",s5p:"Brand warranty on electrical and engine machines. Ask us for the warranty card.",s6h:"Expert Advice",s6p:"Not sure which machine you need? Tell us your work and capacity; we suggest the right one.",
-payp:"Pay the way that is easiest for you.",m1:"Cash at Shop",m4:"Bank Transfer",m5:"Mobile Banking / Fonepay",m6:"Cheque (regular customers)",qrnote:"Demo QR for design only. Replace it with your real eSewa QR image.",
-conp:"Visit our shop or send us your requirement.",addr:"Address",phone:"Phone",send:"Send via WhatsApp",fabout:"Commercial and industrial equipment supplier serving Butwal, Rupandehi and western Nepal.",ql:"Quick Links",fol:"Follow Us",
-yc:"Your Cart",sub1:"Subtotal",disc:"Bulk discount",order:"Order on WhatsApp",all:"All",add:"Add to Cart",empty:"Your cart is empty.",added:"Added to cart",
-search:"Search product…",yname:"Your name",yphone:"Phone",yneed:"What do you need?"},
-ne:{hours:"खुला: आइतबार–शुक्रबार, बिहान ८:०० – साँझ ७:००",sub:"व्यावसायिक तथा औद्योगिक उपकरण आपूर्तिकर्ता",n_home:"गृहपृष्ठ",n_cat:"वर्गहरू",n_shop:"पसल",n_off:"थोक छुट",n_svc:"सेवाहरू",n_pay:"भुक्तानी",n_con:"नक्सा र सम्पर्क",greet:"🙏 जय श्री राधा कृष्ण",
-h1a:"भरपर्दो मेसिनहरू",h1b:"हरेक वर्कशप र खेतका लागि",hp:"बुटवलमा व्यावसायिक तथा औद्योगिक उपकरण आपूर्तिकर्ता। इन्जिनियरिङ तथा वर्कशप उपकरण, निर्माण तथा अटोमोबाइल सामग्री, काठ र कृषि औजारहरू उचित बजार मूल्यमा।",shopnow:"अहिले किन्नुहोस्",askwa:"व्हाट्सएपमा सोध्नुहोस्",b1:"उत्पादन",b2:"वर्ग",b3:"बिक्री पछिको सेवा",
-catp:"उत्पादन हेर्न वर्ग छान्नुहोस्।",shopp:"मूल्य नेपाली रुपैयाँमा (NPR), बुटवल बजारको अनुमानित खुद्रा दर।",pnote:"* मूल्यमा लागू हुने ठाउँमा १३% भ्याट समावेश छ; ब्रान्ड र स्टकअनुसार फरक पर्न सक्छ। ताजा दरका लागि ०७१-५३६५०९ मा फोन गर्नुहोस्।",
-offp:"ठेकेदार साइट, वर्कशप वा सहकारीका लागि किन्दै हुनुहुन्छ? धेरै किन्नुहोस्, कम तिर्नुहोस्। छुट कार्टमा आफैं लागू हुन्छ।",t1:"५–९ वस्तुमा",t2:"१०–१९ वस्तुमा",t3:"२०+ वस्तु वा विशेष टेन्डरमा",
-svcp:"हामीले बेचेको हरेक मेसिनको पछाडि हामी उभिन्छौं।",s1h:"स्पेयर पार्ट्स",s1p:"बेल्ट, बेयरिङ, कार्बन ब्रस, ब्लेड, पम्प सिल, स्पार्क प्लग आदि प्रायः लोकप्रिय ब्रान्डका लागि।",s2h:"बिक्री पछिको सेवा",s2p:"जडान सल्लाह, मर्मत, सर्भिसिङ र वारेन्टी सहयोग दक्ष प्राविधिकबाट।",s3h:"डेलिभरी",s3p:"पसलबाटै सोही दिन लैजाने, बुटवलभित्र डेलिभरी, र नेपालका सबै जिल्लामा कार्गो वा बस पार्सल।",s4h:"कोटेसन र बिल",s4p:"कार्यालय, ठेकेदार, विद्यालय र फार्मका लागि प्यान/भ्याट बिल र कोटेसन।",s5h:"वारेन्टी",s5p:"बिजुली र इन्जिन मेसिनमा ब्रान्ड वारेन्टी। वारेन्टी कार्ड माग्नुहोस्।",s6h:"विशेषज्ञ सल्लाह",s6p:"कुन मेसिन चाहिन्छ थाहा छैन? काम र क्षमता भन्नुहोस्, हामी उपयुक्त मेसिन सुझाउँछौं।",
-payp:"तपाईंलाई सजिलो हुने तरिकाले भुक्तानी गर्नुहोस्।",m1:"पसलमा नगद",m4:"बैंक ट्रान्सफर",m5:"मोबाइल बैंकिङ / फोनपे",m6:"चेक (नियमित ग्राहक)",qrnote:"यो डिजाइनका लागि नमुना QR हो। आफ्नो साँचो eSewa QR राख्नुहोस्।",
-conp:"हाम्रो पसलमा आउनुहोस् वा आफ्नो आवश्यकता पठाउनुहोस्।",addr:"ठेगाना",phone:"फोन",send:"व्हाट्सएपमा पठाउनुहोस्",fabout:"बुटवल, रुपन्देही र पश्चिम नेपालमा सेवा दिने व्यावसायिक तथा औद्योगिक उपकरण आपूर्तिकर्ता।",ql:"छिटो लिङ्क",fol:"हामीलाई फलो गर्नुहोस्",
-yc:"तपाईंको कार्ट",sub1:"उप-जम्मा",disc:"थोक छुट",order:"व्हाट्सएपमा अर्डर गर्नुहोस्",all:"सबै",add:"कार्टमा राख्नुहोस्",empty:"तपाईंको कार्ट खाली छ।",added:"कार्टमा थपियो",
-search:"उत्पादन खोज्नुहोस्…",yname:"तपाईंको नाम",yphone:"फोन",yneed:"तपाईंलाई के चाहिन्छ?"}
-};
-var lang="en";
-
-var CATS=[
- {id:"eng",e:"Engineering & Workshop",n:"इन्जिनियरिङ तथा वर्कशप",d:"Welding, drilling, grinding, compressors",nd:"वेल्डिङ, ड्रिल, ग्राइन्डर, कम्प्रेसर",i:"⚙️"},
- {id:"con",e:"Construction",n:"निर्माण सामग्री",d:"Mixers, vibrators, cutters, wheelbarrows",nd:"मिक्सर, भाइब्रेटर, कटर, ठेलागाडा",i:"🏗️"},
- {id:"auto",e:"Automobile Gear",n:"अटोमोबाइल सामग्री",d:"Tool kits, jacks, chargers, wrenches",nd:"टुल किट, ज्याक, चार्जर, रेन्च",i:"🚗"},
- {id:"wood",e:"Woodworking",n:"काठ सम्बन्धी औजार",d:"Saws, planers, routers, chisels",nd:"आरा, रन्दा, राउटर, छेनी",i:"🪚"},
- {id:"agri",e:"Agricultural Tools",n:"कृषि औजार",d:"Pumps, chaff cutters, mowers, sprayers",nd:"पम्प, चाफ कटर, घाँस काट्ने, स्प्रेयर",i:"🌾"}
+const products = [
+ {id:1,name:"Arc Welding Machine",cat:"engineering",price:8500,icon:"fa-bolt",desc:"Reliable welding machine for workshop use.",label:"Popular"},
+ {id:2,name:"Bench Drill Machine",cat:"engineering",price:18500,icon:"fa-gears",desc:"Precision drilling for metal and workshop tasks."},
+ {id:3,name:"Air Compressor 2HP",cat:"engineering",price:28000,icon:"fa-wind",desc:"Suitable for garages and small workshops.",label:"Featured"},
+ {id:4,name:"Industrial Lathe Machine",cat:"engineering",price:450000,icon:"fa-industry",desc:"Industrial metal turning equipment."},
+ {id:5,name:"Angle Grinder 4 Inch",cat:"construction",price:2400,icon:"fa-screwdriver-wrench",desc:"Grinding and cutting for everyday work."},
+ {id:6,name:"Demolition Hammer",cat:"construction",price:18500,icon:"fa-hammer",desc:"Heavy-duty breaking and demolition tool."},
+ {id:7,name:"Concrete Mixer Machine",cat:"construction",price:95000,icon:"fa-industry",desc:"Concrete mixing equipment for construction."},
+ {id:8,name:"Plate Compactor",cat:"construction",price:125000,icon:"fa-layer-group",desc:"Ground compaction for construction projects."},
+ {id:9,name:"Hydraulic Car Jack",cat:"automobile",price:6500,icon:"fa-car",desc:"Heavy lifting solution for vehicle workshops."},
+ {id:10,name:"Wheel Balancer",cat:"automobile",price:185000,icon:"fa-circle-notch",desc:"Automotive wheel balancing equipment."},
+ {id:11,name:"Tyre Changer Machine",cat:"automobile",price:225000,icon:"fa-car-side",desc:"Professional tyre changing equipment.",label:"Workshop"},
+ {id:12,name:"Two Post Car Lift",cat:"automobile",price:450000,icon:"fa-car",desc:"Automotive workshop vehicle lifting system."},
+ {id:13,name:"Electric Water Pump",cat:"agriculture",price:8500,icon:"fa-water",desc:"Water pumping solution for agricultural use."},
+ {id:14,name:"Power Tiller",cat:"agriculture",price:185000,icon:"fa-tractor",desc:"Agricultural land preparation equipment."},
+ {id:15,name:"Wood Cutting Machine",cat:"agriculture",price:35000,icon:"fa-tree",desc:"Woodworking and cutting machine."},
+ {id:16,name:"Industrial CNC Machine",cat:"engineering",price:1000000,icon:"fa-industry",desc:"Advanced computer-controlled industrial machinery."}
 ];
-/* [category, English name, Nepali name, price (NPR), English note, Nepali note, photo file in images/ folder (optional)] */
-var P=[
- ["eng","Hacksaw Blade 12 inch (1 pc)","ह्याक्सो ब्लेड १२ इन्च (१ पिस)",100,"High carbon steel","हाई कार्बन स्टिल"],
- ["eng","Cutting Disc 4 inch (pack of 10)","कटिङ डिस्क ४ इन्च (१० को प्याक)",450,"For angle grinder","एंगल ग्राइन्डरका लागि"],
- ["eng","Welding Electrode 2.5mm (1 kg)","वेल्डिङ इलेक्ट्रोड २.५mm (१ केजी)",480,"Mild steel, smooth arc","माइल्ड स्टिल, चिल्लो आर्क"],
- ["eng","Bench Vice 6 inch","बेन्च भाइस ६ इन्च",4500,"Heavy cast iron, swivel base","भारी कास्ट आइरन, घुम्ने बेस"],
- ["eng","Angle Grinder 4 inch (850W)","एंगल ग्राइन्डर ४ इन्च (८५०W)",6500,"Cutting and grinding","काट्न र घोट्न"],
- ["eng","Hydraulic Bottle Jack 3 Ton","हाइड्रोलिक बोतल ज्याक ३ टन",4200,"Steel body, safety valve","स्टिल बडी, सेफ्टी भल्भ"],
- ["eng","Inverter Welding Machine 200A","इन्भर्टर वेल्डिङ मेसिन २००A",18500,"IGBT, portable, with holder","IGBT, सजिलै बोक्न मिल्ने"],
- ["eng","Bench Drill Machine 13mm","बेन्च ड्रिल मेसिन १३mm",24000,"Pillar type, 5-speed","पिलर प्रकार, ५ स्पीड"],
- ["eng","Air Compressor 50 Litre","एयर कम्प्रेसर ५० लिटर",32000,"2HP, oil lubricated","२HP, तेल लुब्रिकेटेड"],
- ["eng","Petrol Generator 3 kVA","पेट्रोल जेनेरेटर ३ केभिए",75000,"Recoil start, 4-stroke","रिकोइल स्टार्ट, ४-स्ट्रोक"],
- ["eng","Diesel Generator 20 kVA (Silent)","डिजेल जेनेरेटर २० केभिए (साइलेन्ट)",1000000,"Canopy type, 3-phase","क्यानोपी प्रकार, ३-फेज"],
- ["con","Cement Trowel / Plastering Tool","करनी (प्लास्टर औजार)",250,"Steel blade, wooden handle","स्टिल पाता, काठको समात्ने"],
- ["con","Measuring Tape 50m","नाप्ने टेप ५० मि.",1200,"Fibreglass, with case","फाइबरग्लास, केससहित"],
- ["con","Heavy Wheelbarrow (Double Wheel)","भारी ठेलागाडा (दुई चक्का)",6500,"Steel tray, pneumatic tyres","स्टिल ट्रे, हावा भर्ने टायर","wheelbarrow.jpg"],
- ["con","Rebar Cutter 28mm","सरिया कटर २८mm",28000,"Electric, cuts up to 28mm","२८mm सम्म काट्छ"],
- ["con","Concrete Vibrator 2HP","कंक्रिट भाइब्रेटर २HP",38000,"With 6 ft needle","६ फिट निडलसहित"],
- ["con","Concrete Mixer Half Bag (Electric)","कंक्रिट मिक्सर आधा झोला (बिजुली)",85000,"Electric motor, hopper type","बिजुली मोटर, हपर प्रकार"],
- ["con","Concrete Mixer 1 Bag (Diesel)","कंक्रिट मिक्सर १ झोला (डिजेल)",145000,"Engine drive, tyre mounted","इन्जिन चालित, टायरसहित","concrete-mixer.jpg"],
- ["con","Construction Hoist 500 kg","निर्माण होइस्ट ५०० केजी",225000,"For lifting material on site","साइटमा सामान उठाउन"],
- ["auto","Wheel Spanner (Cross)","ह्विल स्प्यानर (क्रस)",450,"Fits most cars","प्रायः कारमा मिल्ने"],
- ["auto","Grease Gun 500cc","ग्रिस गन ५००cc",1400,"Heavy duty, with hose","हेभी ड्युटी, पाइपसहित"],
- ["auto","Spanner Set 12 pcs","स्प्यानर सेट १२ पिस",1800,"Chrome vanadium","क्रोम भेनाडियम"],
- ["auto","Battery Charger 12V/24V","ब्याट्री चार्जर १२V/२४V",5500,"Auto cut-off","अटो कट-अफ"],
- ["auto","Electric Impact Wrench","इलेक्ट्रिक इम्प्याक्ट रेन्च",7800,"1/2 inch drive","१/२ इन्च ड्राइभ"],
- ["auto","Socket Tool Kit 108 pcs","सकेट टुल किट १०८ पिस",9500,"CR-V steel, with case","CR-V स्टिल, केससहित"],
- ["auto","Trolley Jack 2 Ton","ट्रली ज्याक २ टन",11000,"Low profile, for cars and SUVs","कार तथा जिपका लागि"],
- ["wood","Sandpaper Sheets (pack of 5)","सेन्डपेपर (५ पिसको प्याक)",100,"Assorted grit","विभिन्न ग्रिट"],
- ["wood","Wood Chisel Set (6 pcs)","काठ छेनी सेट (६ पिस)",1800,"Hardened steel","कडा स्टिल"],
- ["wood","Jigsaw Machine","जिगसो मेसिन",5500,"Variable speed","स्पीड मिलाउन मिल्ने"],
- ["wood","Circular Saw 7 inch","सर्कुलर आरा ७ इन्च",9500,"1400W, adjustable depth","१४००W, गहिराइ मिलाउन मिल्ने"],
- ["wood","Electric Planer 82mm","इलेक्ट्रिक रन्दा ८२mm",11000,"650W, smooth finishing","६५०W, चिल्लो फिनिसिङ"],
- ["wood","Wood Router 1/4 inch","वुड राउटर १/४ इन्च",12000,"1200W, with bits","१२००W, बिटसहित"],
- ["wood","Wood Lathe Machine","वुड लेथ मेसिन",85000,"For turning and carving","काठ खोप्न र आकार दिन"],
- ["agri","Garden Hand Sprayer 2 Litre","बगैँचा हाते स्प्रेयर २ लिटर",350,"Pressure pump type","प्रेसर पम्प प्रकार"],
- ["agri","Knapsack Sprayer 16 Litre","स्प्रेयर ट्याङ्की १६ लिटर",3800,"Manual, strong tank","म्यानुअल, बलियो ट्याङ्की"],
- ["agri","Submersible Pump 1HP","सबमर्सिबल पम्प १HP",22000,"220V, for water and drainage","२२०V, पानी तथा ढल निकासका लागि","submersible-pump.jpg"],
- ["agri","Petrol Water Pump 2 inch","पेट्रोल वाटर पम्प २ इन्च",24000,"4-stroke engine","४-स्ट्रोक इन्जिन"],
- ["agri","Petrol Grass Cutter / Brush Cutter","पेट्रोल घाँस काट्ने मेसिन",28000,"2-stroke, 52cc","२-स्ट्रोक, ५२cc"],
- ["agri","Chaff Cutter 1HP (Motor)","चाफ कटर १HP (मोटरसहित)",32000,"Electric motor with stand","स्ट्यान्डसहित बिजुली मोटर","chaff-cutter.jpg"],
- ["agri","Petrol Lawn Mower 21 inch","पेट्रोल लन मोवर २१ इन्च",62000,"4-stroke engine, side discharge","४-स्ट्रोक इन्जिन, साइड डिस्चार्ज","lawn-mower.jpg"],
- ["agri","Power Tiller 12HP","पावर टिलर १२HP",185000,"Diesel, with rotary attachment","डिजेल, रोटरीसहित"]
-].map(function(a,i){return{id:i,c:a[0],en:a[1],ne:a[2],p:a[3],de:a[4],dn:a[5],img:a[6]||""}});
-var ICON={eng:"⚙️",con:"🏗️",auto:"🚗",wood:"🪚",agri:"🌾"};
-var cart={},cur="all";
-function rs(n){return "Rs "+Math.round(n).toLocaleString("en-IN")}
-function t(k){return T[lang][k]||k}
 
-function renderCats(){
- $("#catGrid").html(CATS.map(function(c){return '<div class="cat" data-c="'+c.id+'"><div class="ic">'+c.i+'</div><h3>'+(lang=="en"?c.e:c.n)+'</h3><p>'+(lang=="en"?c.d:c.nd)+'</p></div>'}).join(""));
- var f='<button data-c="all" class="'+(cur=="all"?"on":"")+'">'+t("all")+'</button>';
- CATS.forEach(function(c){f+='<button data-c="'+c.id+'" class="'+(cur==c.id?"on":"")+'">'+(lang=="en"?c.e:c.n)+'</button>'});
- $("#filters").html(f);
+let cart=[];
+let currentFilter="all";
+
+function money(n){
+ return "Rs. "+Number(n).toLocaleString("en-IN");
 }
+
 function renderProducts(){
- var q=$("#q").val().toLowerCase();
- var h=P.filter(function(p){return(cur=="all"||p.c==cur)&&(p.en+p.ne).toLowerCase().indexOf(q)>-1}).map(function(p){
-  var cat=CATS.filter(function(c){return c.id==p.c})[0];
-  return '<div class="card"><div class="thumb">'+
-   (p.img?'<img src="images/'+p.img+'" alt="'+p.en+'" loading="lazy" onerror="this.remove()">':'')+
-   '<span style="font-size:3.6rem">'+ICON[p.c]+'</span><span class="tag">'+(lang=="en"?cat.e:cat.n)+'</span></div>'+
-   '<div class="info"><h4>'+(lang=="en"?p.en:p.ne)+'</h4><small>'+(lang=="en"?p.de:p.dn)+'</small>'+
-   '<div class="row"><span class="price">'+rs(p.p)+'</span><button class="btn sm add" data-id="'+p.id+'">+ '+t("add")+'</button></div></div></div>'}).join("");
- $("#products").html(h||'<p style="grid-column:1/-1;text-align:center;color:#888">No product found.</p>');
-}
-function renderCart(){
- var n=0,st=0,h="";
- $.each(cart,function(id,q){var p=P[id];n+=q;st+=q*p.p;
-  h+='<div class="it"><div><b>'+(lang=="en"?p.en:p.ne)+'</b><br>'+rs(p.p)+'</div><div class="qty"><button data-m="'+id+'">−</button> '+q+' <button data-pl="'+id+'">+</button></div></div>'});
- var pc=n>=20?12:n>=10?8:n>=5?5:0,d=st*pc/100;
- $("#items").html(h||'<p style="color:#888;margin-top:20px">'+t("empty")+'</p>');
- $("#cc").text(n);$("#st").text(rs(st));$("#ds").text("- "+rs(d)+(pc?" ("+pc+"%)":""));$("#gt").text(rs(st-d));
- return{n:n,st:st,d:d,pc:pc};
-}
-function applyLang(){
- $("html").attr("lang",lang);
- $("[data-i18n]").each(function(){$(this).text(t($(this).data("i18n")))});
- $("[data-ph]").each(function(){$(this).attr("placeholder",t($(this).data("ph")))});
- renderCats();renderProducts();renderCart();
-}
+ let search=$("#searchInput").val().toLowerCase();
+ let filtered=products.filter(p=>
+  (currentFilter==="all"||p.cat===currentFilter)&&
+  (p.name.toLowerCase().includes(search)||p.desc.toLowerCase().includes(search))
+ );
 
-$(".lang button").click(function(){lang=$(this).data("l");$(".lang button").removeClass("on");$(this).addClass("on");applyLang()});
-$("#burger").click(function(){$("#nav").toggleClass("open")});
-$("#nav a").click(function(){$("#nav").removeClass("open")});
-$(document).on("click",".cat",function(){cur=$(this).data("c");renderCats();renderProducts();$("html,body").animate({scrollTop:$("#shop").offset().top-70},500)});
-$(document).on("click","#filters button",function(){cur=$(this).data("c");renderCats();renderProducts()});
-$("#q").on("input",renderProducts);
-$(document).on("click",".add",function(){var id=$(this).data("id");cart[id]=(cart[id]||0)+1;renderCart();toast(t("added"))});
-$(document).on("click","[data-pl]",function(){cart[$(this).data("pl")]++;renderCart()});
-$(document).on("click","[data-m]",function(){var id=$(this).data("m");if(--cart[id]<=0)delete cart[id];renderCart()});
-function openC(){$("#drawer").addClass("open");$("#ov").fadeIn(200)}
-function closeC(){$("#drawer").removeClass("open");$("#ov").fadeOut(200)}
-$("#openCart").click(openC);$("#closeCart,#ov").click(closeC);
-$("#order").click(function(){
- var r=renderCart();if(!r.n){toast(t("empty"));return}
- var m="Hello Tinau Machinery, I want to order:\n";
- $.each(cart,function(id,q){m+="- "+P[id].en+" x "+q+" = "+rs(q*P[id].p)+"\n"});
- m+="Subtotal: "+rs(r.st)+"\nDiscount: "+rs(r.d)+"\nTotal: "+rs(r.st-r.d);
- window.open("https://wa.me/9779857044106?text="+encodeURIComponent(m),"_blank");
-});
-$("#enq").submit(function(e){e.preventDefault();
- var m="Hello Tinau Machinery,\nName: "+$("#en").val()+"\nPhone: "+$("#ep").val()+"\nRequirement: "+$("#em").val();
- window.open("https://wa.me/9779857044106?text="+encodeURIComponent(m),"_blank");
-});
-function toast(s){$("#toast").text(s).addClass("show");setTimeout(function(){$("#toast").removeClass("show")},1600)}
-$(window).on("scroll",function(){
- var y=$(this).scrollTop()+120;
- $("nav a.l").each(function(){var s=$($(this).attr("href"));if(s.length&&s.offset().top<=y&&s.offset().top+s.outerHeight()>y){$("nav a.l").removeClass("on");$(this).addClass("on")}});
-});
-
-/* Demo QR (decorative only) */
-(function(){
- var N=29,seed=20260,s="";
- function rnd(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296}
- function finder(x,y){return x<7&&y<7||x>=N-7&&y<7||x<7&&y>=N-7}
- function fp(x,y){var ox=x>=N-7?N-7:0,oy=y>=N-7?N-7:0,a=x-ox,b=y-oy;return a==0||a==6||b==0||b==6||(a>=2&&a<=4&&b>=2&&b<=4)}
- for(var y=0;y<N;y++)for(var x=0;x<N;x++){
-  var on=finder(x,y)?fp(x,y):rnd()>.52;
-  if(on)s+='<rect x="'+x+'" y="'+y+'" width="1" height="1"/>';
+ let html="";
+ if(!filtered.length){
+  html='<div class="no-products">No matching products found. Please try another search.</div>';
  }
- $("#qr").html('<svg viewBox="-2 -2 '+(N+4)+' '+(N+4)+'" width="210" height="210" fill="#0b2a5b" shape-rendering="crispEdges"><rect x="-2" y="-2" width="'+(N+4)+'" height="'+(N+4)+'" fill="#fff"/>'+s+'<rect x="11" y="11" width="7" height="7" fill="#fff"/><text x="14.5" y="16.7" font-size="5" font-weight="800" text-anchor="middle" fill="#60bb46" font-family="Poppins,sans-serif">e</text></svg>');
-})();
+ filtered.forEach(p=>{
+  html+=`
+  <div class="product-card">
+   <div class="product-img">
+    <i class="fa-solid ${p.icon}"></i>
+    ${p.label?`<span class="product-label">${p.label}</span>`:""}
+   </div>
+   <div class="product-info">
+    <span class="product-category">${p.cat}</span>
+    <h3>${p.name}</h3>
+    <p class="product-description">${p.desc}</p>
+    <div class="price">${money(p.price)} <small>/ unit</small></div>
+    <div class="product-buttons">
+     <button onclick="addToCart(${p.id})"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+     <button onclick="orderProduct(${p.id})"><i class="fa-brands fa-whatsapp"></i> Enquire</button>
+    </div>
+   </div>
+  </div>`;
+ });
+ $("#productGrid").html(html);
+}
 
-$("#pc").text(P.length);
-$("#yr").text(new Date().getFullYear());
-applyLang();
+function setFilter(cat){
+ currentFilter=cat;
+ $(".filter").removeClass("active");
+ $(".filter").each(function(){
+  if($(this).text().toLowerCase().includes(cat==="all"?"all":cat)){
+   $(this).addClass("active");
+  }
+ });
+ renderProducts();
+}
+
+$("#searchInput").on("input",renderProducts);
+
+function addToCart(id){
+ let p=products.find(x=>x.id===id);
+ let item=cart.find(x=>x.id===id);
+ if(item)item.qty++;
+ else cart.push({...p,qty:1});
+ updateCart();
+ showToast(p.name+" added to cart!");
+}
+
+function updateCart(){
+ let count=cart.reduce((s,p)=>s+p.qty,0);
+ $("#cartCount").text(count);
+ let total=0;
+ let html="";
+ cart.forEach(p=>{
+  total+=p.price*p.qty;
+  html+=`
+  <div class="cart-item">
+   <div><strong>${p.name}</strong><br>${money(p.price)} × ${p.qty}
+   <br><button onclick="changeQty(${p.id},-1)">−</button>
+   <button onclick="changeQty(${p.id},1)">+</button></div>
+   <button onclick="removeItem(${p.id})"><i class="fa-solid fa-trash"></i></button>
+  </div>`;
+ });
+ $("#cartItems").html(html||"<p style='padding:30px 0;color:#789'>Your cart is currently empty.</p>");
+ $("#cartTotal").text(money(total));
+}
+
+function changeQty(id,n){
+ let p=cart.find(x=>x.id===id);
+ if(!p)return;
+ p.qty+=n;
+ if(p.qty<=0)cart=cart.filter(x=>x.id!==id);
+ updateCart();
+}
+
+function removeItem(id){
+ cart=cart.filter(x=>x.id!==id);
+ updateCart();
+}
+
+function toggleCart(){
+ $("#cartPanel").toggleClass("open");
+ $("#overlay").toggleClass("show");
+}
+
+function orderProduct(id){
+ let p=products.find(x=>x.id===id);
+ let msg=`Hello Tinau Machinery! I am interested in:\n${p.name}\nSuggested price: ${money(p.price)}\nPlease confirm availability and final price.`;
+ window.open("https://wa.me/9779857044106?text="+encodeURIComponent(msg),"_blank");
+}
+
+function checkoutWhatsApp(){
+ if(!cart.length){showToast("Your cart is empty!");return;}
+ let msg="Hello Tinau Machinery! I would like to order:\n\n";
+ cart.forEach(p=>{
+  msg+=`${p.name} x ${p.qty} = ${money(p.price*p.qty)}\n`;
+ });
+ let total=cart.reduce((s,p)=>s+p.price*p.qty,0);
+ msg+=`\nEstimated Total: ${money(total)}\nPlease confirm availability, delivery and payment details.`;
+ window.open("https://wa.me/9779857044106?text="+encodeURIComponent(msg),"_blank");
+}
+
+function showToast(msg){
+ $("#toast").text(msg).fadeIn(200);
+ setTimeout(()=>$("#toast").fadeOut(300),2300);
+}
+
+// Demo QR code - intentionally not a payment credential.
+$("#demoQR").attr("src",
+ "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data="+
+ encodeURIComponent("DEMO ONLY - TINAU MACHINERY - NOT VALID FOR PAYMENT")
+);
+
+// Language switch
+let nepali=false;
+$("#languageBtn").on("click",function(){
+ nepali=!nepali;
+ $(this).text(nepali?"English":"नेपाली");
+ $("[data-en]").each(function(){
+  $(this).text(nepali?$(this).attr("data-np"):$(this).attr("data-en"));
+ });
+ showToast(nepali?"भाषा नेपालीमा परिवर्तन भयो":"Language changed to English");
 });
+
+$("#year").text(new Date().getFullYear());
+
+renderProducts();
+updateCart();
 </script>
 </body>
 </html>
